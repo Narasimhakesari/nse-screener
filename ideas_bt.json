@@ -1,12 +1,12 @@
 {
- "built": "2026-12-03T17:16Z",
+ "built": "2026-12-04T22:29Z",
  "train": [
   "2022-09-23",
   "2024-12-31"
  ],
  "test": [
   "2025-01-01",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "bench": {
   "train": {
@@ -23,7 +23,7 @@
    }
   },
   "test": {
-   "cagr": 5.8,
+   "cagr": 5.7,
    "dd": -18.7,
    "sharpe": 0.38,
    "trades": 0,
@@ -31,11 +31,11 @@
    "avg": null,
    "years": {
     "2025": 2.7,
-    "2026": 7.5
+    "2026": 7.4
    }
   },
   "full": {
-   "cagr": 18.1,
+   "cagr": 18.0,
    "dd": -24.0,
    "sharpe": 1.08,
    "trades": 0,
@@ -46,7 +46,7 @@
     "2023": 46.7,
     "2024": 20.3,
     "2025": 2.7,
-    "2026": 7.5
+    "2026": 7.4
    }
   }
  },
@@ -75,7 +75,7 @@
  },
  "ideas": {
   "Pullback in an uptrend: dips to the 20-day average, then closes above yesterday's high": {
-   "signals": 19649,
+   "signals": 19660,
    "target": null,
    "stop": 0.08,
    "days": 30,
@@ -86,9 +86,9 @@
     "sharpe": 1.24
    },
    "test": {
-    "cagr": -0.9,
+    "cagr": -0.1,
     "dd": -34.0,
-    "sharpe": 0.09,
+    "sharpe": 0.12,
     "trades": 124,
     "win": 33.1,
     "avg": -0.37,
@@ -97,14 +97,14 @@
      "time": 44.0
     }
    },
-   "test_top10_median": -13.5,
+   "test_top10_median": -13.35,
    "test_top10_range": [
-    -19.9,
-    -0.9
+    -20.2,
+    -0.1
    ]
   },
   "Pullback in a momentum leader (top 50): dips to the 20-day average, then bounces": {
-   "signals": 5343,
+   "signals": 5344,
    "target": 0.2,
    "stop": 0.08,
    "days": 20,
@@ -115,9 +115,9 @@
     "sharpe": 1.13
    },
    "test": {
-    "cagr": 21.6,
+    "cagr": 21.2,
     "dd": -24.7,
-    "sharpe": 0.95,
+    "sharpe": 0.94,
     "trades": 163,
     "win": 49.7,
     "avg": 1.33,
@@ -127,10 +127,10 @@
      "target": 13.0
     }
    },
-   "test_top10_median": 10.65,
+   "test_top10_median": 11.05,
    "test_top10_range": [
-    -5.2,
-    21.6
+    -5.3,
+    21.2
    ]
   },
   "Base breakout: 30-day range under 15%, closes above it on 1.5x volume, above 200-day": {
@@ -145,7 +145,7 @@
     "sharpe": 1.08
    },
    "test": {
-    "cagr": -5.4,
+    "cagr": -5.5,
     "dd": -30.9,
     "sharpe": -0.25,
     "trades": 132,
@@ -157,9 +157,9 @@
      "target": 5.0
     }
    },
-   "test_top10_median": -6.15,
+   "test_top10_median": -6.449999999999999,
    "test_top10_range": [
-    -16.8,
+    -16.9,
     0.3
    ]
   },
@@ -186,14 +186,14 @@
      "time": 36.0
     }
    },
-   "test_top10_median": -8.05,
+   "test_top10_median": -8.2,
    "test_top10_range": [
-    -11.9,
+    -12.3,
     -5.0
    ]
   },
   "First new 52-week high in a month, on above-average volume": {
-   "signals": 1679,
+   "signals": 1680,
    "target": 0.2,
    "stop": 0.1,
    "days": 30,
@@ -204,9 +204,9 @@
     "sharpe": 1.02
    },
    "test": {
-    "cagr": 1.8,
+    "cagr": 1.9,
     "dd": -19.5,
-    "sharpe": 0.19,
+    "sharpe": 0.2,
     "trades": 191,
     "win": 45.5,
     "avg": 0.16,
@@ -216,14 +216,14 @@
      "target": 16.0
     }
    },
-   "test_top10_median": 2.45,
+   "test_top10_median": 2.5,
    "test_top10_range": [
-    -4.9,
-    11.8
+    -4.8,
+    11.7
    ]
   },
   "Near the 52-week high (within 5%), strongest 3-month gain, newly in top 30": {
-   "signals": 1620,
+   "signals": 1621,
    "target": 0.15,
    "stop": 0.1,
    "days": 30,
@@ -234,7 +234,7 @@
     "sharpe": 1.41
    },
    "test": {
-    "cagr": 23.2,
+    "cagr": 23.3,
     "dd": -20.0,
     "sharpe": 1.09,
     "trades": 127,
@@ -246,14 +246,14 @@
      "time": 29.0
     }
    },
-   "test_top10_median": 17.8,
+   "test_top10_median": 17.95,
    "test_top10_range": [
     0.3,
-    28.5
+    28.6
    ]
   },
   "3-month momentum: newly in the top 30": {
-   "signals": 1190,
+   "signals": 1192,
    "target": 0.2,
    "stop": 0.1,
    "days": 20,
@@ -264,26 +264,26 @@
     "sharpe": 1.16
    },
    "test": {
-    "cagr": 6.6,
+    "cagr": 7.0,
     "dd": -18.0,
-    "sharpe": 0.42,
-    "trades": 278,
-    "win": 48.2,
-    "avg": 0.55,
+    "sharpe": 0.44,
+    "trades": 279,
+    "win": 48.4,
+    "avg": 0.58,
     "why": {
-     "time": 56.0,
+     "time": 57.0,
      "stop": 32.0,
      "target": 11.0
     }
    },
-   "test_top10_median": 9.1,
+   "test_top10_median": 9.55,
    "test_top10_range": [
-    0.0,
-    31.1
+    0.6,
+    31.4
    ]
   },
   "6-month momentum: newly in the top 30": {
-   "signals": 904,
+   "signals": 906,
    "target": null,
    "stop": 0.05,
    "days": 20,
@@ -294,7 +294,7 @@
     "sharpe": 1.51
    },
    "test": {
-    "cagr": 12.4,
+    "cagr": 12.2,
     "dd": -23.1,
     "sharpe": 0.67,
     "trades": 180,
@@ -305,14 +305,14 @@
      "time": 42.0
     }
    },
-   "test_top10_median": -0.35000000000000003,
+   "test_top10_median": -0.55,
    "test_top10_range": [
-    -14.6,
-    25.0
+    -14.4,
+    25.4
    ]
   },
   "12-month momentum: newly in the top 50 (this site's rule)": {
-   "signals": 949,
+   "signals": 950,
    "target": 0.2,
    "stop": 0.1,
    "days": 30,
@@ -323,9 +323,9 @@
     "sharpe": 1.46
    },
    "test": {
-    "cagr": 20.6,
+    "cagr": 21.0,
     "dd": -15.4,
-    "sharpe": 1.08,
+    "sharpe": 1.1,
     "trades": 206,
     "win": 48.1,
     "avg": 1.84,
@@ -335,14 +335,14 @@
      "target": 21.0
     }
    },
-   "test_top10_median": 13.1,
+   "test_top10_median": 13.2,
    "test_top10_range": [
-    1.7,
-    23.6
+    2.6,
+    23.8
    ]
   },
   "12-month momentum: newly in the top 30": {
-   "signals": 712,
+   "signals": 714,
    "target": 0.15,
    "stop": 0.1,
    "days": 10,
@@ -353,26 +353,26 @@
     "sharpe": 1.52
    },
    "test": {
-    "cagr": 8.9,
+    "cagr": 9.0,
     "dd": -13.2,
-    "sharpe": 0.65,
-    "trades": 305,
-    "win": 50.5,
-    "avg": 0.65,
+    "sharpe": 0.66,
+    "trades": 306,
+    "win": 50.3,
+    "avg": 0.64,
     "why": {
      "time": 78.0,
      "stop": 13.0,
      "target": 9.0
     }
    },
-   "test_top10_median": 10.2,
+   "test_top10_median": 10.25,
    "test_top10_range": [
-    4.6,
-    20.6
+    4.7,
+    20.4
    ]
   },
   "Beating the market by the most over 3 months, above 50-day, newly in the top 20": {
-   "signals": 992,
+   "signals": 994,
    "target": 0.2,
    "stop": 0.05,
    "days": 20,
@@ -383,9 +383,9 @@
     "sharpe": 1.4
    },
    "test": {
-    "cagr": 1.4,
+    "cagr": 1.2,
     "dd": -19.8,
-    "sharpe": 0.17,
+    "sharpe": 0.16,
     "trades": 359,
     "win": 35.1,
     "avg": 0.16,
@@ -395,14 +395,14 @@
      "target": 10.0
     }
    },
-   "test_top10_median": 1.6,
+   "test_top10_median": 1.45,
    "test_top10_range": [
-    -12.9,
-    21.5
+    -13.3,
+    21.4
    ]
   },
   "Narrow-range day (NR7) in an uptrend, then a close above its high": {
-   "signals": 6197,
+   "signals": 6207,
    "target": null,
    "stop": 0.1,
    "days": 30,
@@ -413,25 +413,25 @@
     "sharpe": 1.39
    },
    "test": {
-    "cagr": -11.2,
+    "cagr": -11.3,
     "dd": -38.6,
-    "sharpe": -0.45,
-    "trades": 210,
-    "win": 34.8,
-    "avg": -1.55,
+    "sharpe": -0.46,
+    "trades": 211,
+    "win": 35.1,
+    "avg": -1.5,
     "why": {
-     "time": 50.0,
-     "stop": 50.0
+     "time": 51.0,
+     "stop": 49.0
     }
    },
-   "test_top10_median": -15.600000000000001,
+   "test_top10_median": -15.8,
    "test_top10_range": [
     -23.4,
-    -7.4
+    -7.6
    ]
   },
   "MACD crosses up above zero, above 200-day": {
-   "signals": 4699,
+   "signals": 4703,
    "target": null,
    "stop": 0.1,
    "days": 30,
@@ -442,21 +442,21 @@
     "sharpe": 1.14
    },
    "test": {
-    "cagr": -0.9,
+    "cagr": -0.8,
     "dd": -21.8,
     "sharpe": 0.06,
-    "trades": 200,
-    "win": 37.0,
-    "avg": -0.25,
+    "trades": 201,
+    "win": 36.8,
+    "avg": -0.29,
     "why": {
      "time": 56.0,
      "stop": 44.0
     }
    },
-   "test_top10_median": -1.8,
+   "test_top10_median": -1.7999999999999998,
    "test_top10_range": [
-    -14.2,
-    9.1
+    -14.0,
+    9.3
    ]
   },
   "Bollinger squeeze breakout: tightest bands in 6 months, close above the upper band": {
@@ -471,9 +471,9 @@
     "sharpe": 0.47
    },
    "test": {
-    "cagr": -17.0,
+    "cagr": -16.9,
     "dd": -38.3,
-    "sharpe": -0.95,
+    "sharpe": -0.94,
     "trades": 94,
     "win": 34.0,
     "avg": -1.9,
@@ -483,14 +483,14 @@
      "target": 11.0
     }
    },
-   "test_top10_median": -16.4,
+   "test_top10_median": -16.25,
    "test_top10_range": [
-    -20.2,
-    -12.9
+    -19.4,
+    -12.6
    ]
   },
   "Golden cross: 50-day crosses above 200-day": {
-   "signals": 732,
+   "signals": 734,
    "target": null,
    "stop": 0.1,
    "days": 20,
@@ -501,9 +501,9 @@
     "sharpe": 1.32
    },
    "test": {
-    "cagr": 0.8,
+    "cagr": 1.3,
     "dd": -24.8,
-    "sharpe": 0.14,
+    "sharpe": 0.17,
     "trades": 117,
     "win": 44.4,
     "avg": 0.37,
@@ -512,10 +512,10 @@
      "stop": 28.0
     }
    },
-   "test_top10_median": -3.2,
+   "test_top10_median": -2.9000000000000004,
    "test_top10_range": [
-    -7.7,
-    0.8
+    -7.2,
+    1.3
    ]
   },
   "Strongest sectors: top-3 sectors by 3-month return, stock newly in its top 30 by 3-month gain": {
@@ -542,14 +542,14 @@
      "target": 11.0
     }
    },
-   "test_top10_median": -1.4,
+   "test_top10_median": -1.5,
    "test_top10_range": [
-    -4.5,
-    21.4
+    -4.4,
+    21.8
    ]
   },
   "Gap up 3%+ on 2x volume that holds into the close, above 200-day": {
-   "signals": 225,
+   "signals": 226,
    "target": null,
    "stop": 0.1,
    "days": 30,
@@ -560,21 +560,21 @@
     "sharpe": 1.18
    },
    "test": {
-    "cagr": -0.9,
+    "cagr": -1.0,
     "dd": -18.2,
     "sharpe": 0.02,
-    "trades": 58,
-    "win": 41.4,
-    "avg": -0.71,
+    "trades": 59,
+    "win": 42.4,
+    "avg": -0.38,
     "why": {
-     "time": 57.0,
-     "stop": 43.0
+     "time": 58.0,
+     "stop": 42.0
     }
    },
    "test_top10_median": 3.5,
    "test_top10_range": [
-    -2.7,
-    9.1
+    -2.8,
+    8.8
    ]
   },
   "Delivery-backed rise: delivery % 1.5x normal, up 3%+, in an uptrend": {
@@ -589,22 +589,22 @@
     "sharpe": 0.41
    },
    "test": {
-    "cagr": 1.6,
+    "cagr": 1.3,
     "dd": -7.1,
-    "sharpe": 0.49,
-    "trades": 23,
-    "win": 30.4,
-    "avg": 1.66,
+    "sharpe": 0.4,
+    "trades": 25,
+    "win": 28.0,
+    "avg": 1.11,
     "why": {
-     "stop": 65.0,
-     "target": 26.0,
-     "time": 9.0
+     "stop": 68.0,
+     "target": 24.0,
+     "time": 8.0
     }
    },
-   "test_top10_median": 1.35,
+   "test_top10_median": 1.05,
    "test_top10_range": [
-    -1.3,
-    4.0
+    -2.0,
+    3.3
    ]
   }
  }
